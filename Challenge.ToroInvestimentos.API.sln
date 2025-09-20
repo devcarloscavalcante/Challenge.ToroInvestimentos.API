@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge.ToroInvestimentos.Worker", "Challenge.ToroInvestimentos.Worker\Challenge.ToroInvestimentos.Worker.csproj", "{C09AF7E8-D743-4727-BD56-A96B97695956}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Worker", "Worker", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{898E70BB-6707-4B7A-B53F-50C4F3B043D5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1 - API", "1 - API", "{FC490729-D31B-4225-ABD3-F9F278C91192}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3 - Domain", "3 - Domain", "{576E5CEE-923D-4A38-8F39-EDB68C4E9481}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4 - Infrastructure", "4 - Infrastructure", "{511EC836-E405-4655-9510-E25B44B4466B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge.ToroInvestimentos.API", "Challenge.ToroInvestimentos.API\Challenge.ToroInvestimentos.API.csproj", "{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge.ToroInvestimentos.Domain", "Challenge.ToroInvestimentos.Domain\Challenge.ToroInvestimentos.Domain.csproj", "{6BEC9B9C-88AD-FE70-21A6-115A400BAC25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge.ToroInvestimentos.Application", "Challenge.ToroInvestimentos.Application\Challenge.ToroInvestimentos.Application.csproj", "{1602F96E-6C1A-24A3-99AD-0867B4C66FDE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2 - Application", "2 - Application", "{94DEE3FB-29C1-4D52-BA3D-FE9B9E1A3A44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge.ToroInvestimentos.Infrastructure", "Challenge.ToroInvestimentos.Infrastructure\Challenge.ToroInvestimentos.Infrastructure.csproj", "{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C09AF7E8-D743-4727-BD56-A96B97695956}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C09AF7E8-D743-4727-BD56-A96B97695956}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C09AF7E8-D743-4727-BD56-A96B97695956}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C09AF7E8-D743-4727-BD56-A96B97695956}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BEC9B9C-88AD-FE70-21A6-115A400BAC25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BEC9B9C-88AD-FE70-21A6-115A400BAC25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BEC9B9C-88AD-FE70-21A6-115A400BAC25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BEC9B9C-88AD-FE70-21A6-115A400BAC25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1602F96E-6C1A-24A3-99AD-0867B4C66FDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1602F96E-6C1A-24A3-99AD-0867B4C66FDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1602F96E-6C1A-24A3-99AD-0867B4C66FDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1602F96E-6C1A-24A3-99AD-0867B4C66FDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C09AF7E8-D743-4727-BD56-A96B97695956} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FC490729-D31B-4225-ABD3-F9F278C91192} = {898E70BB-6707-4B7A-B53F-50C4F3B043D5}
+		{576E5CEE-923D-4A38-8F39-EDB68C4E9481} = {898E70BB-6707-4B7A-B53F-50C4F3B043D5}
+		{511EC836-E405-4655-9510-E25B44B4466B} = {898E70BB-6707-4B7A-B53F-50C4F3B043D5}
+		{16FFF0E1-965E-47FD-A7F1-0BCE3EF032C0} = {FC490729-D31B-4225-ABD3-F9F278C91192}
+		{6BEC9B9C-88AD-FE70-21A6-115A400BAC25} = {576E5CEE-923D-4A38-8F39-EDB68C4E9481}
+		{1602F96E-6C1A-24A3-99AD-0867B4C66FDE} = {94DEE3FB-29C1-4D52-BA3D-FE9B9E1A3A44}
+		{94DEE3FB-29C1-4D52-BA3D-FE9B9E1A3A44} = {898E70BB-6707-4B7A-B53F-50C4F3B043D5}
+		{DDF23326-C4E7-CA60-4FFA-72D7A9AFD647} = {511EC836-E405-4655-9510-E25B44B4466B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6F4849C-F6E3-455A-A263-E5CF1B288C59}
+	EndGlobalSection
+EndGlobal
